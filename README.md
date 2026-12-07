@@ -1,71 +1,39 @@
-## Getting Started with Create React App
+## SRM Notes
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Notes app for SRM courses: write notes per subject, search them and keep them saved in your browser.
 
-## Available Scripts
+- Live app: https://sairohitp.github.io/srm-notes/
+- Project page: https://sairohitp.github.io/srm-notes/project/
+- All projects: https://sairohitp.github.io/portfolio/
 
-In the project directory, you can run:
+### Features
 
-### `npm start`
+- Notes grouped by subject
+- Search across all notes
+- Saved in the browser with localStorage
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Tech stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+React (Create React App).
 
-### `npm test`
+### Run locally
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Task | Command |
+|---|---|
+| Install | `npm install` |
+| Run the dev server | `npm start` |
+| Build | `npm run build` |
+| Build the project page | `make site` |
+| Preview the project page | `make serve`, then visit http://localhost:8000 |
+| Run the tests | `make test` |
+| Run in Docker | `make docker`, then visit http://localhost:8080 |
 
-### `npm run build`
+### Project structure
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-# srm-notes
+| Path | Contents |
+|---|---|
+| `README.md` | This file |
+| `package-lock.json` | File |
+| `package.json` | npm scripts and dependencies |
+| `public` | Static assets |
+| `src` | Application source |

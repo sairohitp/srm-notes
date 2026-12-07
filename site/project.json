@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/srm-notes",
+  "branch": "main",
+  "title": "SRM Notes",
+  "description": "Notes app for SRM courses: write notes per subject, search them and keep them saved in your browser.",
+  "accent": "#364fc7",
+  "app": "https://sairohitp.github.io/srm-notes/"
+}
